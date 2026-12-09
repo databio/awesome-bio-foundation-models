@@ -66,7 +66,7 @@ A collection of large-scale pretrained models built specifically for biological 
 
 ## RNA models
 
-- [CodonFM](https://github.com/NVIDIA-Digital-Bio/CodonFM): codon-level RNA encoder (80M to 1B parameters) pretrained on 131 million protein-coding sequences from 22,000 species
+- [CodonFM](https://github.com/NVIDIA-BioNeMo/CodonFM): codon-level mRNA encoder family (80M to 5B parameters) pretrained on over 130 million protein-coding sequences from over 22,000 species
 - [Orthrus](https://github.com/bowang-lab/Orthrus): contrastive mature RNA model for functional property prediction
 - [RhoFold](https://github.com/ml4bio/RhoFold): language-model-based RNA 3D structure prediction
 - [RIBOSPAN](https://github.com/GAIR-NLP/RIBOSPAN-FM): 1.6B-parameter long-context RNA foundation model natively pretrained on full transcripts up to 10,240 nt
