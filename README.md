@@ -130,7 +130,7 @@ A collection of large-scale pretrained models built specifically for biological 
 - [TITAN](https://github.com/mahmoodlab/TITAN): multimodal whole-slide foundation model for pathology
 - [UNI](https://github.com/mahmoodlab/UNI): general-purpose pathology image encoder
 - [Virchow](https://huggingface.co/paige-ai/Virchow): large pathology foundation model
-- [Virchow2](https://huggingface.co/paige-ai/Virchow2): mixed-magnification pathology foundation model (632M and 1.9B parameter versions) pretrained on about 3.1 million whole-slide images
+- [Virchow2](https://huggingface.co/paige-ai/Virchow2): mixed-magnification pathology foundation model (632M-parameter ViT) pretrained on 3.1 million whole-slide images
 
 ## Biomedical text and knowledge models
 
