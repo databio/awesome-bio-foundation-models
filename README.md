@@ -121,6 +121,7 @@ A collection of large-scale pretrained models built specifically for biological 
 - [CONCH](https://github.com/mahmoodlab/CONCH): vision-language foundation model for computational pathology
 - [H-optimus-0](https://huggingface.co/bioptimus/H-optimus-0): open foundation model for pathology image representation
 - [Hibou](https://github.com/histai/hibou): vision transformer foundation models pretrained on over 1 million histology whole-slide images for computational pathology
+- [LSM foundation model](https://github.com/AdinaScheinfeld/lsm_fm_public_repo): 3D foundation model for light sheet fluorescence microscopy pretrained on a curated multi-organism volume collection with masked reconstruction and image-text alignment
 - [OpenPhenom](https://huggingface.co/recursionpharma/OpenPhenom): channel-agnostic masked autoencoder (ViT-S/16) that embeds multi-channel Cell Painting microscopy images
 - [Phikon](https://huggingface.co/owkin/phikon): open foundation model for histology representation based on ViT-B/16 pretrained on 40 million human histopathology tiles
 - [Phikon-v2](https://huggingface.co/owkin/phikon-v2): vision transformer foundation model pretrained on 450M pan-cancer histology images for biomarker prediction and computational pathology
@@ -129,6 +130,7 @@ A collection of large-scale pretrained models built specifically for biological 
 - [TITAN](https://github.com/mahmoodlab/TITAN): multimodal whole-slide foundation model for pathology
 - [UNI](https://github.com/mahmoodlab/UNI): general-purpose pathology image encoder
 - [Virchow](https://huggingface.co/paige-ai/Virchow): large pathology foundation model
+- [Virchow2](https://huggingface.co/paige-ai/Virchow2): mixed-magnification pathology foundation model (632M and 1.9B parameter versions) pretrained on about 3.1 million whole-slide images
 
 ## Biomedical text and knowledge models
 
